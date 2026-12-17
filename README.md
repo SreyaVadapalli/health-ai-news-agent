@@ -1,7 +1,7 @@
 # health-ai-news-agent
 # Healthcare AI News Agent
 
-A Python agent that runs every morning, searches the web for the top healthcare-AI stories of the last 24 hours, and explains why each one matters to a hospital-software company.
+A Python agent that runs every morning, searches the web for the top healthcare-AI stories of the last 24 hours.
 
 Built with the Claude API (web search tool)
 
